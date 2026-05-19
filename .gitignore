@@ -218,6 +218,11 @@ $RECYCLE.BIN/
 *.egg-info
 dist/
 build/
+
+# Local experiment caches
+experiments/__pycache__/
+experiments/results/.cache/
+experiments/results/.mplconfig/
 build_release*/
 eggs/
 parts/
@@ -294,3 +299,4 @@ highs-problem-set
 Options.md
 
 build-latest
+bench/

@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-05-12T18:43:06.904034+00:00",
+  "highs_binary": "/Users/ritviksood/Desktop/cs498_project/HiGHS/build/bin/highs",
+  "instances": "dfl001,fome12,pds-40,pds-80,pilot87,sgpf5y6,stormG2_1000,truss,watson_1,watson_2",
+  "manifest": "experiments/bench_manifest.csv",
+  "parallel_threads": 4,
+  "strategies": "serial,sip,pami",
+  "timed_runs": 3,
+  "warmup_runs": 1
+}

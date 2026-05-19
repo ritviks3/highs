@@ -1,0 +1,6 @@
+timestamp_utc,action,source_run_id,appended_instances,replaced_instances,manifest,strategies,warmup_runs,timed_runs,parallel_threads,notes
+2026-05-12T20:09:35.366977+00:00,migrate_legacy,,"dfl001,fome12,pds-40,pds-80,pilot87,sgpf5y6,stormG2_1000,truss,watson_1,watson_2",,experiments/bench_manifest.csv,"serial,sip,pami",1,3,4,Migrated legacy flat results into per-run layout
+2026-05-13T00:58:21.661299+00:00,append_replace,append_0008,ex10,,experiments/bench_manifest.csv,"serial,sip,pami",1,3,4,Rebuilt experiment outputs after staged append/replace
+2026-05-13T02:04:13.010922+00:00,append_replace,append_0013,s250r10,,experiments/bench_manifest.csv,"serial,sip,pami",1,3,4,Rebuilt experiment outputs after staged append/replace
+2026-05-13T03:27:38.620382+00:00,append_replace,append_0016,supportcase10,,experiments/bench_manifest.csv,"serial,sip,pami",1,3,4,Rebuilt experiment outputs after staged append/replace
+2026-05-13T08:22:14.601018+00:00,append_replace,append_0017,rmine15,,experiments/bench_manifest.csv,"serial,sip,pami",1,3,4,Rebuilt experiment outputs after staged append/replace

@@ -1,0 +1,8 @@
+# Serial dual simplex experiment template
+solver = simplex
+presolve = choose
+simplex_crash_strategy = 0
+highs_analysis_level = 14
+parallel = off
+simplex_strategy = 1
+threads = 1

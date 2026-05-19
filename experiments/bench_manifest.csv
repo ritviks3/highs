@@ -1,0 +1,22 @@
+benchmark_id,replacement_for,source,relative_path,rows,cols,nonzeros,density,density_bucket,size_bucket,notes
+dfl001,dfl001,user_bench_folder_expanded,bench/expanded/dfl001.mps,6071,12230,35632,0.000480,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+fome12,fome12,user_bench_folder_expanded,bench/expanded/fome12.mps,24284,48920,142528,0.000120,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+ns1688926,ns1688926,user_bench_folder_expanded,bench/expanded/ns1688926.mps,32768,16587,1712128,0.003150,low,large,Expanded from Netlib compressed MPS or local generator bundle
+pds-40,pds-40,user_bench_folder_expanded,bench/expanded/pds-40.mps,66844,212859,462128,0.000032,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+pds-80,pds-80,user_bench_folder_expanded,bench/expanded/pds-80.mps,129181,426278,919524,0.000017,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+pilot87,pilot87,user_bench_folder_expanded,bench/expanded/pilot87.mps,2030,4883,73152,0.007380,low,medium,Expanded from Netlib compressed MPS or local generator bundle
+sgpf5y6,sgpf5y6,user_bench_folder_expanded,bench/expanded/sgpf5y6.mps,246077,308634,828070,0.000011,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+stormG2_1000,stormG2_1000,user_bench_folder_expanded,bench/expanded/stormG2_1000.mps,528185,1259121,3341696,0.000005,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+truss,truss,user_bench_folder_expanded,bench/expanded/truss.mps,1000,8806,27836,0.003161,low,medium,Expanded from Netlib compressed MPS or local generator bundle
+watson_1,watson_1,user_bench_folder_expanded,bench/expanded/watson_1.mps,201155,383927,1052028,0.000014,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+watson_2,watson_2,user_bench_folder_expanded,bench/expanded/watson_2.mps,352013,671861,1841028,0.000008,very_low,large,Expanded from Netlib compressed MPS or local generator bundle
+ex10,ex10,plato_lpopt_download,bench/misc/ex10.mps,69608,17680,1179680,0.000959,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+irish-electricity,irish-electricity,plato_lpopt_download,bench/misc/irish-electricity.mps,104259,61728,538809,0.000084,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+neos-3025225,neos-3025225,plato_lpopt_download,bench/misc/neos-3025225.mps,91572,69846,9357952,0.001463,low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+neos-5052403-cygnet,neos-5052403-cygnet,plato_lpopt_download,bench/misc/neos-5052403-cygnet.mps,38268,32868,4931172,0.003920,low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+qap15,qap15,plato_lpopt_download,bench/misc/qap15.mps,6330,22275,117000,0.000830,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+rmine15,rmine15,plato_lpopt_download,bench/misc/rmine15.mps,358395,42438,922170,0.000061,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+s100,s100,plato_lpopt_download,bench/misc/s100.mps,14733,364417,2127752,0.000396,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+s250r10,s250r10,plato_lpopt_download,bench/misc/s250r10.mps,10962,273142,1572104,0.000525,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+savsched1,savsched1,plato_lpopt_download,bench/misc/savsched1.mps,295989,328575,1846351,0.000019,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
+supportcase10,supportcase10,plato_lpopt_download,bench/misc/supportcase10.mps,165684,14770,555292,0.000227,very_low,large,Downloaded from ASU LPopt benchmark set and decompressed locally
